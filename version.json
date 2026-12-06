@@ -2,5 +2,5 @@
   "versionCode": 5,
   "versionName": "1.3.0",
   "changelog": "New in 1.3.0: The world map was rebuilt, so every house, door and sign now lines up. Battles are a real strategy game: type matchups hit twice as hard, creatures faint, trainers fight back with teams, and losing a battle costs coins. Buttons are bigger. Conversation text now highlights the words as they are spoken, and Next skips the voice to match. The game can update itself now: when the update banner appears, tap Update and you can save your game first.",
-  "apkUrl": "https://raw.githubusercontent.com/cbt71293-theriot/trail-buddies-releases/main/TrailBuddies.apk"
+  "apkUrl": "https://github.com/cbt71293-theriot/trail-buddies-releases/releases/download/v1.3.0/TrailBuddies.apk"
 }
