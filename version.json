@@ -1,6 +1,6 @@
 {
-  "apkUrl": "https://github.com/cbt71293-theriot/trail-buddies-releases/releases/download/v1.3.4/TrailBuddies.apk",
-  "changelog": "New in 1.3.4: The up and down arrows on the D-pad now have open space between them, so they are easier to press one at a time without catching the other. Same game, same save \u2014 just easier to steer.",
-  "versionCode": 9,
-  "versionName": "1.3.4"
+  "apkUrl": "https://github.com/cbt71293-theriot/trail-buddies-releases/releases/download/v1.3.5/TrailBuddies.apk",
+  "changelog": "New in 1.3.5: The whole world got a fresh coat of paint! The grass now looks like grass, and the tall grass where wild buddies hide stands out tall and dark so you can spot it. Signs are wooden boards that match the houses, lodge beds look like real beds, and the Capture Orb is now a shiny aqua crystal ball on a gold stand. Battles now show the colors of the place you are exploring.",
+  "versionCode": 10,
+  "versionName": "1.3.5"
 }
